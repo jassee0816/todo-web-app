@@ -9,7 +9,7 @@
 <body>
   <main class="container">
     <h1>待办清单</h1>
-    <p class="subtitle">记录要做的事情，完成后及时勾掉。</p>
+    <p class="subtitle">记录要做的事情，标注优先级，完成后及时勾掉。</p>
 
     <form id="todo-form" class="todo-form">
       <input
@@ -19,8 +19,20 @@
         autocomplete="off"
         required
       />
+      <select id="priority-select" class="priority-select" aria-label="选择优先级">
+        <option value="high">高优先级</option>
+        <option value="medium" selected>中优先级</option>
+        <option value="low">低优先级</option>
+      </select>
       <button type="submit" class="btn-primary">添加</button>
     </form>
+
+    <div class="filter-bar" id="filter-bar">
+      <button type="button" class="filter-btn active" data-filter="all">全部</button>
+      <button type="button" class="filter-btn" data-filter="high">高</button>
+      <button type="button" class="filter-btn" data-filter="medium">中</button>
+      <button type="button" class="filter-btn" data-filter="low">低</button>
+    </div>
 
     <p id="stats" class="stats"></p>
 

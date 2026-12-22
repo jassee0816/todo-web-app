@@ -50,6 +50,15 @@ h1 {
   border-color: #3b82f6;
 }
 
+.priority-select {
+  padding: 10px 12px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff;
+  outline: none;
+}
+
 .btn-primary {
   padding: 10px 18px;
   border: none;
@@ -62,6 +71,28 @@ h1 {
 
 .btn-primary:hover {
   background: #2563eb;
+}
+
+.filter-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.filter-btn {
+  border: 1px solid #d0d5dd;
+  background: #fff;
+  color: #444;
+  border-radius: 16px;
+  padding: 6px 14px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  color: #fff;
 }
 
 .stats {
@@ -91,6 +122,26 @@ h1 {
 .todo-item.done .text {
   text-decoration: line-through;
   color: #999;
+}
+
+.priority-tag {
+  flex: none;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 12px;
+  color: #fff;
+}
+
+.priority-tag.high {
+  background: #d92d20;
+}
+
+.priority-tag.medium {
+  background: #f79009;
+}
+
+.priority-tag.low {
+  background: #98a2b3;
 }
 
 .del-btn {
